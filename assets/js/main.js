@@ -121,20 +121,6 @@
     }
   });
 
-  /* ---------- Before / after compare ---------- */
-  var compare = document.getElementById("compare");
-  var range = document.getElementById("compareRange");
-  if (compare && range) {
-    var setPos = function (value) {
-      var v = Math.max(0, Math.min(100, Number(value)));
-      compare.style.setProperty("--pos", v + "%");
-      range.value = v;
-    };
-    setPos(range.value);
-    range.addEventListener("input", function () { setPos(range.value); });
-    setPos(range.value);
-  }
-
   /* ---------- Smile stories ---------- */
   var cases = [
     {
